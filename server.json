@@ -3,7 +3,7 @@
   "name": "com.okhlopkov/community",
   "title": "Telegram AI Search (OHLD)",
   "description": "Search 100+ Telegram AI channels and chats: what people say about Claude Code, Codex, Cursor, MCP.",
-  "version": "1.1.0",
+  "version": "2.0.0",
   "websiteUrl": "https://okhlopkov.com/mcp/",
   "repository": {
     "url": "https://github.com/ohld/telegram-ai-search-mcp",
