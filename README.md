@@ -6,7 +6,7 @@ Web search barely sees Telegram. This MCP server searches 100+ public Telegram c
 
 Ask your agent:
 
-- Why did my Codex limits reset?
+- How do I control Claude Code and Codex from my phone?
 - How do people split work between Claude Code and Codex?
 - What changed in Claude Code this week?
 
