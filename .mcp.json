@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ohld": {
+      "type": "http",
+      "url": "https://mcp.okhlopkov.com/mcp"
+    }
+  }
+}

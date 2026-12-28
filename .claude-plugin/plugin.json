@@ -1,0 +1,21 @@
+{
+  "name": "telegram-ai-search",
+  "version": "1.0.0",
+  "description": "Search 100+ Telegram AI channels and chats: what people say about Claude Code, Codex, Cursor, MCP.",
+  "author": {
+    "name": "Dan Okhlopkov",
+    "url": "https://okhlopkov.com"
+  },
+  "homepage": "https://okhlopkov.com/mcp/",
+  "repository": "https://github.com/ohld/telegram-ai-search-mcp",
+  "license": "MIT",
+  "keywords": [
+    "telegram",
+    "search",
+    "mcp",
+    "ai",
+    "claude-code",
+    "codex"
+  ],
+  "privacyPolicyUrl": "https://okhlopkov.com/privacy/"
+}

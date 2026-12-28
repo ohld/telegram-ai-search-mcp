@@ -1,0 +1,10 @@
+{
+  "name": "telegram-ai-search",
+  "version": "1.0.0",
+  "description": "Search 100+ Telegram AI channels and chats: what people say about Claude Code, Codex, Cursor, MCP.",
+  "mcpServers": {
+    "ohld": {
+      "httpUrl": "https://mcp.okhlopkov.com/mcp"
+    }
+  }
+}

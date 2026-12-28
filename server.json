@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.okhlopkov/community",
+  "title": "Telegram AI Search (OHLD)",
+  "description": "Search 100+ Telegram AI channels and chats: what people say about Claude Code, Codex, Cursor, MCP.",
+  "version": "1.1.0",
+  "websiteUrl": "https://okhlopkov.com/mcp/",
+  "repository": {
+    "url": "https://github.com/ohld/telegram-ai-search-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://okhlopkov.com/apple-touch-icon.png",
+      "mimeType": "image/png",
+      "sizes": ["180x180"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.okhlopkov.com/mcp"
+    }
+  ]
+}

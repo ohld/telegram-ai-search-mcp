@@ -1,0 +1,13 @@
+{
+  "name": "ohld",
+  "owner": { "name": "Dan Okhlopkov", "url": "https://okhlopkov.com" },
+  "description": "Telegram AI Search: 100+ Telegram channels and chats about AI for your agent.",
+  "plugins": [
+    {
+      "name": "telegram-ai-search",
+      "source": "./",
+      "description": "Search 100+ Telegram AI channels and chats: what people say about Claude Code, Codex, Cursor, MCP.",
+      "homepage": "https://okhlopkov.com/mcp/"
+    }
+  ]
+}
