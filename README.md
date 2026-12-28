@@ -14,7 +14,7 @@ Most messages are in Russian. Ask in any language, your agent translates.
 
 ## Connect
 
-Endpoint: `https://mcp.okhlopkov.com/mcp` (Streamable HTTP, OAuth). Free. A browser window opens and you sign in with Telegram. No Telegram API keys, and the server cannot read your own chats.
+Endpoint: `https://mcp.okhlopkov.com/mcp` (Streamable HTTP, OAuth). Free. A browser window opens and you sign in with Telegram. No Telegram API keys, and the server cannot read your own chats. Always-on context cost: under 250 tokens in Claude Code (measured in December 2026).
 
 **Claude Code**
 
